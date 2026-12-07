@@ -1,204 +1,867 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sama Shravan Reddy | Unity Game Developer</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Sama Shravan Reddy - Unity Game Developer and Game QA Tester. Explore Unity projects, skills, experience and certifications.">
+
+    <meta name="author" content="Sama Shravan Reddy">
+
+    <title>Sama Shravan Reddy | Unity Game Developer & Game QA Tester</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        accent: '#2563eb',
+                        dark: '#0f172a'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .project-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 55px;
+            height: 3px;
+            background: #2563eb;
+            border-radius: 5px;
+        }
+    </style>
+
 </head>
 
-<body class="bg-gray-50 text-gray-900 font-sans">
+<body class="bg-gray-50 text-gray-800">
 
-  <!-- Header -->
-  <header class="bg-gray-900 text-white py-8">
-    <div class="container mx-auto text-center">
-      <h1 class="text-3xl font-bold">Sama Shravan Reddy</h1>
-      <p class="text-lg text-gray-300 mt-2">
-        Unity Game Developer | C# | Gameplay Systems | UI Engineering
-      </p>
-      <div class="mt-4 space-x-5">
-        <a href="mailto:samashravanreddy1234@gmail.com" class="hover:underline">📧 Email</a>
-        <a href="https://www.linkedin.com/in/sama-shravan-reddy/" target="_blank" class="hover:underline">🔗 LinkedIn</a>
-        <a href="https://github.com/samashravanreddy" target="_blank" class="hover:underline">💻 GitHub</a>
-      </div>
-    </div>
-  </header>
+    <!-- ================= HEADER ================= -->
 
-  <!-- About -->
- <section class="w-full bg-white py-16">
-  <div class="max-w-6xl mx-auto px-6">
-    <h2 class="text-2xl font-semibold mb-4">About Me</h2>
-    <p class="text-gray-700 leading-relaxed">
-      Aspiring <strong>Unity Game Developer</strong> focused on building engaging
-      gameplay systems and interactive experiences. Experienced in Unity 2D/3D,
-      C# scripting, UI systems, and system-based gameplay such as idle mechanics,
-      upgrades, and resource management. Passionate about rapid prototyping
-      and clean game architecture.
-    </p>
-  </div>
-</section>
+    <header class="bg-slate-950 text-white">
 
-  <!-- Skills -->
-  <section class="bg-white py-12 px-6">
-    <div class="container mx-auto">
-      <h2 class="text-2xl font-semibold mb-6">Technical Skills</h2>
-      <ul class="grid grid-cols-2 md:grid-cols-3 gap-4 text-gray-800">
-        <li>🎮 Unity (2D / 3D)</li>
-        <li>⚙️ C# Scripting</li>
-        <li>🧠 Gameplay Systems</li>
-        <li>🖥️ UI Systems & Canvas</li>
-        <li>🔁 GameManager & Coroutines</li>
-        <li>📱 Android Game Build</li>
-        <li>🛠 Git & GitHub</li>
-        <li>📘 Python, JavaScript</li>
-      </ul>
-    </div>
-  </section>
+        <nav class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
 
- ```html
- <!-- Projects -->
-<section class="container mx-auto px-6 py-12">
-  <h2 class="text-2xl font-semibold mb-8">Projects</h2>
+            <a href="#" class="text-xl font-bold">
+                Shravan<span class="text-blue-400">.</span>
+            </a>
 
-  <div class="grid md:grid-cols-2 gap-6">
+            <div class="flex flex-wrap gap-5 text-sm text-gray-300">
 
-    <!-- Wind & Physics Simulation -->
-    <div class="bg-white p-6 rounded-xl shadow">
-      <h3 class="text-xl font-semibold">
-        Wind & Physics Simulation – Unity 3D
-      </h3>
+                <a href="#about" class="hover:text-blue-400">About</a>
 
-      <p class="text-sm text-gray-500 mt-1">
-        Unity 6 | C#
-      </p>
+                <a href="#skills" class="hover:text-blue-400">Skills</a>
 
-      <p class="text-gray-700 mt-3">
-        A 3D wind and physics simulation featuring a custom
-        runtime wind system with adjustable wind speed, strength,
-        direction, and random variation. Implemented wind-driven
-        vegetation and falling leaf effects using Unity's
-        Particle System.
-      </p>
+                <a href="#projects" class="hover:text-blue-400">Projects</a>
 
-      <div class="mt-5">
-        <a href="https://drive.google.com/drive/folders/1m1bN3fi3zz2xbHWZaYuFFXHIkLzZH0K8?usp=drive_link"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
-          Windows Build
-        </a>
-      </div>
-    </div>
+                <a href="#experience" class="hover:text-blue-400">Experience</a>
 
-    <!-- Excavator Empire -->
-    <div class="bg-white p-6 rounded-xl shadow">
-      <h3 class="text-xl font-semibold">
-        Excavator Empire – 2D Idle Game
-      </h3>
+                <a href="#education" class="hover:text-blue-400">Education</a>
 
-      <p class="text-gray-700 mt-2">
-        A 2D idle management game prototype featuring machine
-        upgrades, income-per-second mechanics, and a shared
-        global fuel system. Focused on progression-based
-        gameplay and player feedback loops.
-      </p>
+                <a href="#contact" class="hover:text-blue-400">Contact</a>
 
-      <div class="mt-5 space-x-2">
-        <a href="https://samgame06.itch.io/excavator2d-idle"
-           target="_blank"
-           class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
-          Play Demo
-        </a>
+            </div>
 
-        <a href="https://github.com/samashravanreddy/excavation-idle-game"
-           target="_blank"
-           class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
-          Source Code
-        </a>
-      </div>
-    </div>
+        </nav>
 
-    <!-- Sphere Game -->
-    <div class="bg-white p-6 rounded-xl shadow">
-      <h3 class="text-xl font-semibold">
-        Sphere Game – 3D Prototype
-      </h3>
+        <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
 
-      <p class="text-gray-700 mt-2">
-        A physics-based 3D game prototype with custom UI and
-        GameManager-driven state handling for scoring, restart,
-        and game-over logic.
-      </p>
+            <p class="text-blue-400 font-semibold tracking-widest uppercase text-sm mb-4">
+                Game Developer | Game QA Tester
+            </p>
 
-      <div class="mt-5">
-        <a href="https://github.com/samashravanreddy/Sphere_Game"
-           target="_blank"
-           class="inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
-          View on GitHub
-        </a>
-      </div>
-    </div>
+            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                Hi, I'm <span class="text-blue-400">Sama Shravan Reddy</span>
+            </h1>
 
-  </div>
-</section>
+            <h2 class="text-xl md:text-2xl text-gray-300 mt-5">
+                Unity Game Developer | C# | Gameplay Systems | Quality Assurance
+            </h2>
 
-  <!-- Internship -->
-  <section class="bg-gray-100 py-12 px-6">
-    <div class="container mx-auto max-w-3xl">
-      <h2 class="text-2xl font-semibold mb-4">Internship</h2>
-      <h3 class="text-lg font-bold">
-        Web Development Intern — Techyz Innovative Trainings Pvt. Ltd.
-      </h3>
-      <p class="text-gray-600 italic mt-1">Dec 2022 – Apr 2023</p>
-      <p class="text-gray-700 mt-3">
-        Contributed to a Hospital Management System by developing backend
-        modules for managing patient, doctor, and admin records with secure
-        data handling.
-      </p>
-      <a href="https://drive.google.com/file/d/1Vrg0DNfvQSXrBJgzvNOmpCnWkGYkxISw/view?usp=sharing"
-         target="_blank"
-         class="text-blue-600 hover:underline mt-3 inline-block">
-        Project Reference
-      </a>
-    </div>
-  </section>
+            <p class="text-gray-400 mt-6 max-w-2xl leading-relaxed">
+                B.Tech graduate with hands-on experience in Unity 2D and 3D
+                game development, gameplay programming, game testing,
+                bug identification, and quality assurance.
+                Passionate about creating interactive games and
+                delivering better player experiences.
+            </p>
 
-  <!-- Certifications -->
-  <section class="container mx-auto px-6 py-12">
-    <h2 class="text-2xl font-semibold mb-4">Certifications</h2>
-    <ul class="list-disc ml-6 text-gray-700 space-y-2">
-      <li>
-        <a href="https://learn.unity.com/u/67c66796edbc2a050041d10f"
-           class="text-blue-600 hover:underline">
-          Unity Essentials — Unity Learn
-        </a>
-      </li>
-      <li>
-        <a href="https://www.hackerrank.com/certificates/339da3bf3d02"
-           class="text-blue-600 hover:underline">
-          SQL (Basic) — HackerRank
-        </a>
-      </li>
-    </ul>
-  </section>
+            <div class="flex flex-wrap gap-4 mt-9">
 
-  <!-- Profiles -->
-  <section class="bg-gray-900 text-white py-10">
-    <div class="container mx-auto text-center">
-      <h2 class="text-2xl font-semibold mb-4">Profiles</h2>
-      <div class="space-x-6">
-        <a href="https://github.com/samashravanreddy" class="hover:underline">GitHub</a>
-        <a href="https://learn.unity.com/u/67c66796edbc2a050041d10f" class="hover:underline">Unity Learn</a>
-        <a href="https://leetcode.com/samashravanreddy/" class="hover:underline">LeetCode</a>
-        <a href="https://www.hackerrank.com/samashravanreddy" class="hover:underline">HackerRank</a>
-      </div>
-    </div>
-  </section>
+                <a href="#projects"
+                    class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold">
+                    Explore Projects
+                </a>
 
-  <!-- Footer -->
-  <footer class="bg-gray-800 text-gray-300 text-center py-4">
-    © 2026 Sama Shravan Reddy
-  </footer>
+                <a href="mailto:samashravanreddy1234@gmail.com"
+                    class="border border-gray-500 hover:border-blue-400 px-6 py-3 rounded-lg">
+                    Contact Me
+                </a>
+
+            </div>
+
+            <div class="flex flex-wrap gap-6 mt-9 text-gray-300 text-sm">
+
+                <a href="https://github.com/samashravanreddy"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hover:text-blue-400">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/sama-shravan-reddy/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hover:text-blue-400">
+                    LinkedIn
+                </a>
+
+                <a href="https://samashravanreddy.github.io/Shravan_Portfolio"
+                    target="_blank" rel="noopener noreferrer"
+                    class="hover:text-blue-400">
+                    Portfolio
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="bg-white py-16 md:py-20">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="section-title text-3xl font-bold mb-8">
+                About Me
+            </h2>
+
+            <div class="max-w-4xl">
+
+                <p class="text-gray-600 leading-8 text-lg">
+
+                    I am a B.Tech Data Science graduate interested in
+                    <strong class="text-gray-900">Unity Game Development</strong>
+                    and <strong class="text-gray-900">Game Quality Assurance</strong>.
+
+                    I have practical experience developing 2D and 3D
+                    projects using Unity and C#, implementing gameplay
+                    systems, interactive UI, physics-based mechanics,
+                    and progression systems.
+
+                    <br><br>
+
+                    I also completed a three-month internship as a
+                    <strong class="text-gray-900">Game QA Tester at HorizonX Playr
+                    Private Limited</strong>, where I worked on gameplay
+                    testing, bug identification, reporting, and game validation.
+
+                    <br><br>
+
+                    I enjoy learning new technologies, solving technical
+                    problems, developing game prototypes, and improving
+                    the overall gaming experience.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills" class="py-16 bg-gray-50">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="section-title text-3xl font-bold mb-10">
+                Technical Skills
+            </h2>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Game Development -->
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border">
+
+                    <h3 class="font-bold text-lg mb-4 text-blue-600">
+                        Game Development
+                    </h3>
+
+                    <ul class="space-y-3 text-gray-600">
+
+                        <li>Unity 2D</li>
+                        <li>Unity 3D</li>
+                        <li>Gameplay Programming</li>
+                        <li>Physics Systems</li>
+                        <li>UI Systems</li>
+                        <li>GameManager & Coroutines</li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Game QA -->
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border">
+
+                    <h3 class="font-bold text-lg mb-4 text-blue-600">
+                        Game QA
+                    </h3>
+
+                    <ul class="space-y-3 text-gray-600">
+
+                        <li>Gameplay Testing</li>
+                        <li>Bug Identification</li>
+                        <li>Bug Reporting</li>
+                        <li>Gameplay Validation</li>
+                        <li>Quality Assurance</li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Programming -->
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border">
+
+                    <h3 class="font-bold text-lg mb-4 text-blue-600">
+                        Programming
+                    </h3>
+
+                    <ul class="space-y-3 text-gray-600">
+
+                        <li>C#</li>
+                        <li>JavaScript</li>
+                        <li>PHP</li>
+                        <li>SQL</li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Tools -->
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border">
+
+                    <h3 class="font-bold text-lg mb-4 text-blue-600">
+                        Tools & Technologies
+                    </h3>
+
+                    <ul class="space-y-3 text-gray-600">
+
+                        <li>Unity Editor</li>
+                        <li>Visual Studio</li>
+                        <li>Git & GitHub</li>
+                        <li>MySQL</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section id="projects" class="py-16 bg-white">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="section-title text-3xl font-bold mb-10">
+                My Projects
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-7">
+
+
+                <!-- Wind Simulation -->
+
+                <div class="project-card bg-gray-50 border rounded-xl p-7">
+
+                    <div class="flex justify-between items-start gap-3">
+
+                        <h3 class="text-xl font-bold">
+                            Wind & Physics Simulation
+                        </h3>
+
+                        <span class="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded-full whitespace-nowrap">
+                            Unity 3D
+                        </span>
+
+                    </div>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        Unity 6 | C#
+                    </p>
+
+                    <p class="text-gray-600 leading-7 mt-5">
+
+                        A 3D wind and physics simulation featuring a
+                        custom runtime wind system with adjustable
+                        wind speed, strength, direction, and random
+                        variation.
+
+                        Implemented wind-driven vegetation and falling
+                        leaf effects using Unity Particle System.
+
+                    </p>
+
+                    <ul class="list-disc ml-5 mt-4 text-gray-600 space-y-2">
+
+                        <li>Runtime wind controls.</li>
+                        <li>Wind-driven vegetation effects.</li>
+                        <li>Particle-based falling leaves.</li>
+                        <li>Physics testing and scene optimization.</li>
+
+                    </ul>
+
+                    <div class="mt-6">
+
+                        <a href="https://drive.google.com/drive/folders/1m1bN3fi3zz2xbHWZaYuFFXHIkLzZH0K8?usp=drive_link"
+                            target="_blank" rel="noopener noreferrer"
+                            class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-lg">
+
+                            Windows Build →
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Excavator Empire -->
+
+                <div class="project-card bg-gray-50 border rounded-xl p-7">
+
+                    <div class="flex justify-between items-start gap-3">
+
+                        <h3 class="text-xl font-bold">
+                            Excavator Empire
+                        </h3>
+
+                        <span class="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded-full whitespace-nowrap">
+                            Unity 2D
+                        </span>
+
+                    </div>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        Unity 2D | C#
+                    </p>
+
+                    <p class="text-gray-600 leading-7 mt-5">
+
+                        A 2D idle management game prototype featuring
+                        machine upgrades, income-per-second mechanics,
+                        resource management, and progression-based
+                        gameplay.
+
+                    </p>
+
+                    <ul class="list-disc ml-5 mt-4 text-gray-600 space-y-2">
+
+                        <li>Interactive shop and management UI.</li>
+                        <li>Modular upgrade and progression systems.</li>
+                        <li>Resource management mechanics.</li>
+                        <li>Gameplay debugging and scene transitions.</li>
+
+                    </ul>
+
+                    <div class="mt-6 flex flex-wrap gap-3">
+
+                        <a href="https://samgame06.itch.io/excavator2d-idle"
+                            target="_blank" rel="noopener noreferrer"
+                            class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-lg">
+
+                            Play Demo →
+
+                        </a>
+
+                        <a href="https://github.com/samashravanreddy/excavation-idle-game"
+                            target="_blank" rel="noopener noreferrer"
+                            class="border border-gray-300 hover:border-blue-600 px-5 py-2.5 rounded-lg">
+
+                            Source Code
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Sphere Game -->
+
+                <div class="project-card bg-gray-50 border rounded-xl p-7">
+
+                    <div class="flex justify-between items-start gap-3">
+
+                        <h3 class="text-xl font-bold">
+                            Sphere Game
+                        </h3>
+
+                        <span class="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded-full whitespace-nowrap">
+                            Unity 3D
+                        </span>
+
+                    </div>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        Unity 3D | C#
+                    </p>
+
+                    <p class="text-gray-600 leading-7 mt-5">
+
+                        A physics-based 3D game prototype featuring
+                        player movement, custom UI, and GameManager-driven
+                        game state handling.
+
+                    </p>
+
+                    <ul class="list-disc ml-5 mt-4 text-gray-600 space-y-2">
+
+                        <li>Physics-based gameplay.</li>
+                        <li>Game state management.</li>
+                        <li>Scoring and restart functionality.</li>
+                        <li>Game-over logic and UI.</li>
+
+                    </ul>
+
+                    <div class="mt-6">
+
+                        <a href="https://github.com/samashravanreddy/Sphere_Game"
+                            target="_blank" rel="noopener noreferrer"
+                            class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-lg">
+
+                            View on GitHub →
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EXPERIENCE ================= -->
+
+    <section id="experience" class="py-16 bg-gray-100">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="section-title text-3xl font-bold mb-10">
+                Professional Experience
+            </h2>
+
+
+            <!-- HorizonX Playr -->
+
+            <div class="bg-white rounded-xl border shadow-sm p-7 mb-7">
+
+                <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-3">
+
+                    <div>
+
+                        <h3 class="text-xl font-bold">
+                            Game QA Tester Intern
+                        </h3>
+
+                        <p class="text-blue-600 font-semibold mt-1">
+                            HorizonX Playr Private Limited
+                        </p>
+
+                    </div>
+
+                    <span class="text-gray-500 text-sm italic">
+                        September 2026 – December 2026
+                    </span>
+
+                </div>
+
+                <p class="text-gray-600 mt-5 leading-7">
+
+                    Successfully completed a three-month internship
+                    focused on game testing and quality assurance.
+
+                </p>
+
+                <ul class="list-disc ml-5 mt-4 text-gray-600 space-y-2">
+
+                    <li>Performed gameplay testing and validation to ensure game quality and functionality.</li>
+
+                    <li>Identified, documented, and reported gameplay bugs and software issues.</li>
+
+                    <li>Conducted quality assurance testing to improve the overall gaming experience.</li>
+
+                    <li>Contributed to bug identification and game quality improvements.</li>
+
+                </ul>
+
+                <div class="mt-6">
+
+                    <a href="https://drive.google.com/file/d/195r3Lzgjr70V8LhVFWHHUFiQ_VGq3LLB/view?usp=drive_link"
+                        target="_blank" rel="noopener noreferrer"
+                        class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-lg">
+
+                        View Internship Completion Certificate →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Techyz -->
+
+            <div class="bg-white rounded-xl border shadow-sm p-7">
+
+                <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-3">
+
+                    <div>
+
+                        <h3 class="text-xl font-bold">
+                            Web Development Intern
+                        </h3>
+
+                        <p class="text-blue-600 font-semibold mt-1">
+                            Techyz Innovative Trainings Pvt. Ltd.
+                        </p>
+
+                    </div>
+
+                    <span class="text-gray-500 text-sm italic">
+                        December 2022 – April 2023
+                    </span>
+
+                </div>
+
+                <p class="text-gray-600 mt-5 leading-7">
+
+                    Worked on a Hospital Management System,
+                    contributing to backend development and
+                    database-related tasks.
+
+                </p>
+
+                <ul class="list-disc ml-5 mt-4 text-gray-600 space-y-2">
+
+                    <li>Developed backend modules using PHP and MySQL.</li>
+
+                    <li>Designed relational database schemas and optimized SQL queries.</li>
+
+                    <li>Worked with patient, doctor, and admin record management.</li>
+
+                    <li>Gained experience in debugging and database management.</li>
+
+                </ul>
+
+                <a href="https://drive.google.com/file/d/1Vrg0DNfvQSXrBJgzvNOmpCnWkGYkxISw/view?usp=sharing"
+                    target="_blank" rel="noopener noreferrer"
+                    class="text-blue-600 hover:underline inline-block mt-5">
+
+                    View Project Reference →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EDUCATION ================= -->
+
+    <section id="education" class="py-16 bg-white">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="section-title text-3xl font-bold mb-10">
+                Education
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div class="border rounded-xl p-6">
+
+                    <h3 class="text-lg font-bold">
+                        B.Tech – Data Science
+                    </h3>
+
+                    <p class="text-gray-600 mt-2">
+                        Institute of Aeronautical Engineering,
+                        Hyderabad
+                    </p>
+
+                    <p class="text-gray-500 mt-3">
+                        2023 – 2026
+                    </p>
+
+                    <p class="font-semibold text-blue-600 mt-2">
+                        CGPA: 8.04
+                    </p>
+
+                </div>
+
+                <div class="border rounded-xl p-6">
+
+                    <h3 class="text-lg font-bold">
+                        Diploma – Computer Engineering
+                    </h3>
+
+                    <p class="text-gray-600 mt-2">
+                        Indur Institute of Engineering and Technology,
+                        Siddipet
+                    </p>
+
+                    <p class="text-gray-500 mt-3">
+                        2020 – 2023
+                    </p>
+
+                    <p class="font-semibold text-blue-600 mt-2">
+                        CGPA: 8.52
+                    </p>
+
+                </div>
+
+                <div class="border rounded-xl p-6">
+
+                    <h3 class="text-lg font-bold">
+                        SSC
+                    </h3>
+
+                    <p class="text-gray-600 mt-2">
+                        Gnanadeep High School, Rachrala Boppapur
+                    </p>
+
+                    <p class="text-gray-500 mt-3">
+                        2020
+                    </p>
+
+                    <p class="font-semibold text-blue-600 mt-2">
+                        GPA: 10.0
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CERTIFICATIONS ================= -->
+
+    <section id="certifications" class="py-16 bg-gray-50">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="section-title text-3xl font-bold mb-10">
+                Certifications
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <div class="bg-white border rounded-xl p-6">
+
+                    <h3 class="font-bold text-lg">
+                        Unity Essentials
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Unity Learn
+                    </p>
+
+                    <a href="https://learn.unity.com/u/67c66796edbc2a050041d10f"
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-blue-600 hover:underline inline-block mt-4">
+
+                        View Unity Learn Profile →
+
+                    </a>
+
+                </div>
+
+                <div class="bg-white border rounded-xl p-6">
+
+                    <h3 class="font-bold text-lg">
+                        SQL (Basic)
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        HackerRank
+                    </p>
+
+                    <a href="https://www.hackerrank.com/certificates/339da3bf3d02"
+                        target="_blank" rel="noopener noreferrer"
+                        class="text-blue-600 hover:underline inline-block mt-4">
+
+                        View Certificate →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROFILES ================= -->
+
+    <section class="py-14 bg-slate-950 text-white">
+
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <h2 class="text-3xl font-bold mb-8">
+                Professional Profiles
+            </h2>
+
+            <div class="flex flex-wrap justify-center gap-5">
+
+                <a href="https://github.com/samashravanreddy"
+                    target="_blank" rel="noopener noreferrer"
+                    class="border border-gray-600 hover:border-blue-400 hover:text-blue-400 px-6 py-3 rounded-lg">
+
+                    GitHub
+
+                </a>
+
+                <a href="https://learn.unity.com/u/67c66796edbc2a050041d10f"
+                    target="_blank" rel="noopener noreferrer"
+                    class="border border-gray-600 hover:border-blue-400 hover:text-blue-400 px-6 py-3 rounded-lg">
+
+                    Unity Learn
+
+                </a>
+
+                <a href="https://leetcode.com/samashravanreddy/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="border border-gray-600 hover:border-blue-400 hover:text-blue-400 px-6 py-3 rounded-lg">
+
+                    LeetCode
+
+                </a>
+
+                <a href="https://www.hackerrank.com/samashravanreddy"
+                    target="_blank" rel="noopener noreferrer"
+                    class="border border-gray-600 hover:border-blue-400 hover:text-blue-400 px-6 py-3 rounded-lg">
+
+                    HackerRank
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="py-16 bg-white">
+
+        <div class="max-w-4xl mx-auto px-6 text-center">
+
+            <h2 class="text-3xl font-bold">
+                Let's Connect
+            </h2>
+
+            <p class="text-gray-600 mt-5 leading-7">
+
+                I am interested in opportunities related to
+                Unity Game Development and Game Quality Assurance.
+
+                Feel free to contact me for professional opportunities
+                and collaborations.
+
+            </p>
+
+            <a href="mailto:samashravanreddy1234@gmail.com"
+                class="inline-block mt-7 bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-lg font-semibold">
+
+                Send Me an Email
+
+            </a>
+
+            <p class="text-gray-600 mt-5">
+                +91 6302217010
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-slate-950 text-gray-400 py-6">
+
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <p>
+                © 2026 Sama Shravan Reddy. All Rights Reserved.
+            </p>
+
+            <p class="text-sm mt-2">
+                Built with HTML and Tailwind CSS.
+            </p>
+
+        </div>
+
+    </footer>
 
 </body>
 </html>
